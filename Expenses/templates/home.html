@@ -1,0 +1,57 @@
+{% extends 'base.html'%}
+{% block content %}
+<body>
+
+<form method="GET">
+    <input type="text" name="search" placeholder="search expenses....">
+    <button type="submit">Search</button>
+    <select name="category">
+        <option value="">All category</option>
+        <option value="">Food</option>
+        <option value="">Travel</option>
+        <option value="">Shopping</option>
+        <option value="">Eduction</option>
+        <option value="">Healthcare</option>
+    </select>
+    <button type="submit">Filter</button>
+</form>
+
+
+    
+
+    
+<h2>All Expenses</h2>
+{% for expenses in expenses %}
+
+<p>{{expenses.title}}</p>
+<p>{{expenses.account}}</p>
+<p>{{expenses.category}}</p>
+<p>{{expenses.date}}</p>
+
+
+<a href="{% url 'edit_expenses' expenses.id %}">Edit</a>
+
+<a href="{% url 'delete_expenses' expenses.id %}" 
+onclick="return confirm('Are you sure you want to delete this expense?')">Delete</a>
+
+
+{%empty%}
+<p>No Expenses Found</p>
+
+
+{%endfor%}
+<div class="dashboard">
+    <div class="card">
+        <h3>Total Expenses</h3>
+        <h2>₹ {{total_expenses.account__sum|default:0}}</h2>
+    </div>
+    <div class="card">
+        <h3>Total Transactions</h3>
+        <h2>{{total_transactios}}</h2>
+    </div>
+</div>
+{%endblock%}
+
+
+</body>
+
