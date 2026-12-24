@@ -73,6 +73,15 @@ button:hover {
     background-color: #217dbb;
 }
 
+footer{
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin: 30px;
+}
+
+
 /* Dashboard Container */
 .dashboard {
     display: flex;
@@ -114,6 +123,10 @@ button:hover {
     margin: 0;
 }
 
+
+
+
+
 /* Responsive Design */
 @media (max-width: 600px) {
     .dashboard {
@@ -124,6 +137,5 @@ button:hover {
         width: auto;
     }
 }
-
 
 
