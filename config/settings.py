@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-kn@6lt45)z&b0-$va6fs^b#3f9qg^!%le%d&8b9rn_9o@78wv!
 DEBUG = True
 
 ALLOWED_HOSTS = [
-    'personal-expense-tracker-4-xo6h.onrender.com',
+    '.onrender.com',
     'localhost',
     '127.0.0.1',
 ]
